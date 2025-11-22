@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Montserrat", ui-sans-serif;
+  --bg-main: #ffffff;
+  --bg-main-dark: #000000;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-display);
+    background-color: var(--bg-main);
+  }
+  body {
+    overflow-x: hidden;
+
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  html.dark body {
+    background-color: var(--bg-main-dark);
+  }
+  .theme-transition {
+    transition: background-color 5.3s ease, color 5.3s ease,
+      border-color 5.3s ease;
+  }
+  button {
+    cursor: pointer;
+  }
+
+  .scrollbar {
+    scrollbar-width: thin;
+    scrollbar-color: #a0a0a0 #f1f1f1;
+    border-top-right-radius: 100%;
+  }
+
+  .theme-transition-colors {
+    transition: background-color 0.3s ease, border-color 0.3s ease,
+      color 0.3s ease;
+  }
+}
